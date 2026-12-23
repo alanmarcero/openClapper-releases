@@ -8,7 +8,7 @@ Pitched, four-layer clap synthesizer instrument plugin. Combines a multi-hand pr
 
 ## Features
 
-openClapper synthesizes pitched claps across four independent layers with 8-voice polyphony, multi-output stereo buses, and a 64-sample lookahead brickwall limiter.
+openClapper synthesizes pitched claps across four independent layers with 8-voice polyphony, multi-output stereo buses, and a 64-sample lookahead brickwall limiter (with a 0-sample Zero-Latency option in Setup).
 
 | Feature | Details |
 | --- | --- |
@@ -17,7 +17,7 @@ openClapper synthesizes pitched claps across four independent layers with 8-voic
 | Output shaping | 3-band note-snapped stereo EQ (+/-12 dB per band), master stereo width (0% to 200%), output gain, peak and gain-reduction meters, and brickwall limiter |
 | MIDI and performance | One-shot or Hold notes ADSR envelope, key and velocity trigger zones, choke groups 0-16, tempo-synced Roll & fill (1/8, 1/16, 1/32, 1/16 triplet, up to 32 hits), and per-layer mute, solo, and velocity response |
 | Multi-output and capture | Separate auxiliary stereo buses for Body, Noise, Transient, and Pre-clap; Lock in sample freeze; Drag WAV export; Audition A4 preview |
-| Presets and workflow | 56 factory presets across 6 styles (Uplifting, Rolling, Progressive, Psy, Tech, Classic), searchable user presets with favorites, Undo/Redo, A/B compare, right-click MIDI CC (0-127), Value menu, and Lock Param |
+| Presets and workflow | 56 factory presets across 6 styles (Uplifting, Rolling, Progressive, Psy, Tech, Classic), Patch Library browser, Setup / Extended Settings, searchable user presets with favorites, Undo/Redo, A/B compare, right-click MIDI CC (0-127), Value menu, and Lock Param |
 
 ## Screenshots
 
@@ -42,6 +42,7 @@ Manual install (Windows x64):
 1. Download `openClapper-Windows.zip` from the [latest release](https://github.com/alanmarcero/openClapper-releases/releases/latest).
 2. Extract the formats you use:
    - VST3: copy `openClapper.vst3` to `C:\Program Files\Common Files\VST3`.
+   - CLAP: copy `openClapper.clap` to `C:\Program Files\Common Files\CLAP`.
    - LV2: copy `openClapper.lv2` to `C:\Program Files\Common Files\LV2`.
    - Standalone: run `openClapper.exe` from any folder.
 3. Rescan plugins in your DAW.
