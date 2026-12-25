@@ -13,7 +13,7 @@ openClapper synthesizes pitched claps across four independent layers with 8-voic
 | Feature | Details |
 | --- | --- |
 | Four synthesis layers | Pre-clap flam (1 to 5 bursts within 5 ms with humanize and pan spread), MIDI-tuned resonant body with pitch sweep and Impact punch, 4-texture noise tail (White, Pink, Velvet, Lo-Fi) with pitched Noise tone resonance, and 3-shape transient click (Needle, Crack, Thump) |
-| Effects chain | 4-mode distortion (Tape, Tube, Hard Clip, Wavefold), stereo compressor, gated stereo room reverb, tempo-synced dotted-eighth echo, and host-synced reverse swell |
+| Effects chain | 4-mode distortion (Tape, Tube, Hard Clip, Wavefold), stereo compressor, gated stereo room reverb, tempo-synced dotted-sixteenth echo, and host-synced reverse swell |
 | Output shaping | 3-band note-snapped stereo EQ (+/-12 dB per band), master stereo width (0% to 200%), output gain, peak and gain-reduction meters, and brickwall limiter |
 | MIDI and performance | One-shot or Hold notes ADSR envelope, key and velocity trigger zones, choke groups 0-16, tempo-synced Roll & fill (1/8, 1/16, 1/32, 1/16 triplet, up to 32 hits), and per-layer mute, solo, and velocity response |
 | Multi-output and capture | Separate auxiliary stereo buses for Body, Noise, Transient, and Pre-clap; Lock in sample freeze; Drag WAV export; Audition A4 preview |
