@@ -8,7 +8,7 @@ Pitched, four-layer clap synthesizer instrument plugin. Combines a multi-hand pr
 
 ## Features
 
-openClapper synthesizes pitched claps across four independent layers with 8-voice polyphony, multi-output stereo buses, and a 64-sample lookahead brickwall limiter (with a 0-sample Zero-Latency option in Setup).
+openClapper synthesizes pitched claps across four independent layers with 24-voice polyphony, multi-output stereo buses, and a 64-sample lookahead brickwall limiter (with a 0-sample Zero-Latency option in Setup).
 
 | Feature | Details |
 | --- | --- |
